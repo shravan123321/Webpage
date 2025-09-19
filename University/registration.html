@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registion Form</title>
+</head>
+<body>
+   <header>
+       <table border="1" cellpadding="6" cellspacing="0">
+        <tr>
+            <td>
+              <a href="ContactUs.html" target="_blank">Contact Us </a>  
+            </td>
+            <td>
+                <a href="Department.html" target="_blank">Departments</a>
+            </td>
+            <td>
+                <a href="index.html" target="_blank">Sports</a>
+            </td>
+        </tr>
+       </table>
+        <hr>
+            <h1>University Registration form</h1>
+            <p>Place fill Out the form</p>    
+   </header>
+
+   <main>
+    <form>
+        <h2>Psedonal Details</h2>
+        <label for="name">First Name: </label>
+        <input type="text" id="name" name="name" placeholder="Enter the first name" required>
+        <br><br>
+        <label for="sir_name">Last Name: </label>
+        <input type="text" name="sir_name" id="sir_name" placeholder="enter the last name">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="abc@gmail.com" required>
+         <br><br>
+        <label for="Dob">DOB: </label>
+        <input type="date" name="Dob" id="Dob" required>
+        <br><br>
+        <h3>Gender:</h3>
+        <input type="radio" name="Gender" id="gender" value="Gender"required>
+        <label for="gender">Male</label>
+        <br>
+        <input type="radio" name="Gender" id="gender" value="Gender"required>
+        <label for="gender">Female</label>
+        <br>
+        <input type="radio" name="Gender" id="gender" value="Gender"required>
+        <label for="gender">Other's</label>
+        <br><br>
+
+        <label for="photoupload">Upload You photo: </label>
+        <br>
+        <input type="file" name="photoupload" id="photoupload" value="photo" required>
+        <br><br>
+
+        <hr>
+        <label for="phone">Phone Number: </label>
+        <input type="tel" name="phone" id="phone" required>
+        <br><br>
+       
+        <textarea name="address" id="address" rows="5" cols="20"></textarea> 
+          <br><br>
+
+          <hr>
+
+          <h2>Academic Information </h2>
+          
+          <label for="course">Select Your Course</label>
+          <select name="course" id="course">
+            <option value="Choose options">Choose Options</option>
+            <option value="BCA">BCA</option>
+            <option value="B.Tech">B.Tech</option>
+            <option value="B.Pharma">B.Pharma</option>
+          </select>
+
+
+          <hr>
+
+          <h2>Extracurricular Activites: </h2>
+
+          <label for="sports">Sports</label>
+          <input type="checkbox" name="interest" id="sports" value="Sports">
+          <br><br>
+          <label for="music">music</label>
+          <input type="checkbox" name="interest" id="music" value="music">
+          <br><br>
+          <label for="Technology">Technology</label>
+          <input type="checkbox" name="interest" id="Technology" value="Technology">
+          <br><br>
+
+          <hr>
+            
+          <h2>Create Your account: </h2>
+
+          <label for="username">User Name: </label>
+          <input type="text" name="username" id="username" placeholder="enter the username"required>
+          <br><br>
+          <label for="pass">Create Password: </label>
+          <input type="password" name="password" id="pass" placeholder="password" required>
+          <br><br>
+          <input type="checkbox" name="Agery" id="Agery" required>
+          <label for="Agery">l agree to the terms and conditions </label>
+
+       <hr>
+       <button type="submit">Registion</button>
+       <button type="reset">Clear Form</button>
+
+    </form>
+   </main>
+
+   <footer>
+        <p>Copyright &COPY; Shravan Kumar </p>
+   </footer>
+</body>
+</html>
